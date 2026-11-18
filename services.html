@@ -50,7 +50,6 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="login.html" class="btn btn-primary btn-sm hide-tablet">Login</a>
         <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Theme" title="Toggle Theme">
           <span class="theme-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
           <span class="theme-label">Dark</span>
@@ -59,6 +58,7 @@
           <span class="rtl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4m0 0l4-4M4 7l4 4"/><path d="M4 17h16m0 0l-4-4m4 4l-4 4"/></svg></span>
           <span class="rtl-label">RTL</span>
         </button>
+        <a href="login.html" class="btn btn-primary btn-sm hide-tablet">Login</a>
         <button type="button" class="mobile-toggle" data-mobile-open aria-label="Open Navigation Menu">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
         </button>
@@ -91,11 +91,11 @@
       <a href="dashboard.html"><span>Dashboard</span> <span class="nav-arrow">&rarr;</span></a>
     </nav>
     <div class="mobile-drawer-controls">
-      <a href="login.html" class="btn btn-primary btn-block" style="margin-bottom:0.75rem;">Login</a>
       <div class="mobile-toggles-row">
         <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Theme" title="Toggle Theme"><span class="theme-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="theme-label">Dark</span></button>
         <button type="button" class="icon-btn" data-rtl-toggle aria-label="Toggle RTL" title="Toggle Right-to-Left / Left-to-Right"><span class="rtl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4m0 0l4-4M4 7l4 4"/><path d="M4 17h16m0 0l-4-4m4 4l-4 4"/></svg></span><span class="rtl-label">RTL</span></button>
       </div>
+      <a href="login.html" class="btn btn-primary btn-block" style="margin-top:0.75rem;">Login</a>
     </div>
   </aside>
 
@@ -112,10 +112,6 @@
           <p>
             From high-definition smartboard lectures and on-demand revision libraries to personal mentorship desks and full-scale testing laboratories, every service is engineered to maximize your exam score.
           </p>
-          <div class="hero-cta-group" style="margin-bottom:0;">
-            <a href="#live-coaching" class="btn btn-gold">Explore Service Pillars</a>
-            <a href="courses.html" class="btn btn-outline-light">View Eligible Courses</a>
-          </div>
         </div>
         <div class="page-hero-media reveal">
           <img src="images/image-42.png" alt="Large Indian coaching lecture hall filled with students watching a dual-screen projected faculty lecture" width="998" height="574" />
@@ -670,7 +666,7 @@
                 <h3 class="study-resource-title">Dedicated Student Support &bull; Reading Cubicles &amp; Guidance Cell</h3>
                 <p class="study-resource-desc">Reserved individual cubicles in quiet reading zones, personalized form-filling guidance, SSC/Banking exam notification alerts, and descriptive/interview preparation support.</p>
               </div>
-              <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-top:0.5rem;">
+              <div class="service-btn-group" style="margin-top:0.75rem;">
                 <a href="study-materials.html" class="btn btn-secondary">Browse Complete Study Vault &amp; PDFs &rarr;</a>
                 <button type="button" class="btn btn-outline-dark" data-open-modal="serviceEnquiryModal" data-course-name="Campus Reading Cubicle & Library Pass">Book Campus Cubicle Visit</button>
               </div>
@@ -689,7 +685,7 @@
               Whether you need a complete foundation batch, a targeted test series, or personal mentorship, our academic counsellors will help you customize your study plan.
             </p>
           </div>
-          <div style="display:flex;flex-wrap:wrap;gap:1rem;">
+          <div class="hero-cta-group" style="margin-bottom:0;">
             <button type="button" class="btn btn-gold btn-lg" data-open-modal="serviceEnquiryModal" data-course-name="Complete Coaching & Study Support">Enquire Now</button>
             <a href="courses.html" class="btn btn-outline-light btn-lg">Explore Courses</a>
           </div>
@@ -730,7 +726,7 @@
           <label class="form-label" for="srvSelected">Selected Service / Program *</label>
           <input type="text" id="srvSelected" name="selectedCourse" class="form-control" value="Live Online & Smartboard Coaching" required />
         </div>
-        <div class="form-success-banner" style="display:none;padding:0.9rem 1rem;border-radius:10px;background:var(--bg-mint);color:var(--primary-green);font-weight:600;margin-bottom:1rem;">
+        <div class="form-success-banner" style="display:none;padding:0.9rem 1rem;border-radius:10px;background:var(--bg-mint);color:var(--text-accent);font-weight:600;margin-bottom:1rem;">
           Your service enquiry has been received! Our academic coordinator will contact you with batch timings and demo access details.
         </div>
         <button type="submit" class="btn btn-primary btn-block btn-lg">Submit Service Enquiry</button>

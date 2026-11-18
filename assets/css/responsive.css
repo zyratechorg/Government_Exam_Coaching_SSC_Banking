@@ -93,6 +93,30 @@
     order: 2;
   }
 
+  .hero-home1 .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-home1 .hero-subtitle {
+    margin-inline: auto;
+  }
+
+  .hero-home1 .hero-cta-group {
+    justify-content: center;
+  }
+
+  .hero-home1 .trust-pill-bar {
+    justify-content: center;
+    margin-inline: auto;
+  }
+
+  .hero-home1 .hero-stats-grid {
+    width: 100%;
+  }
+
   .hero-visual-stage {
     max-width: 680px;
     margin-inline: auto;
@@ -133,6 +157,16 @@
     align-items: flex-start;
   }
 
+  .acad-card-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+
+  .acad-card-footer .btn {
+    width: 100%;
+  }
+
   .floating-card-3d.pos-top-start {
     inset-inline-start: 0.5rem;
   }
@@ -171,13 +205,22 @@
     gap: 0.75rem;
   }
 
-  .hero-cta-group {
+  .hero-cta-group,
+  .service-btn-group {
+    width: 100%;
     flex-direction: column;
     align-items: stretch;
   }
 
-  .hero-cta-group .btn {
+  .hero-cta-group .btn,
+  .service-btn-group .btn {
     width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .study-resources-bento {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .floating-card-3d {

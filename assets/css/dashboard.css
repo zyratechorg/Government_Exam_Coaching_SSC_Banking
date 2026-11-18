@@ -455,6 +455,12 @@
   }
 }
 
+@media (min-width: 901px) {
+  [data-dash-collapse] {
+    display: none;
+  }
+}
+
 @media (max-width: 900px) {
   .dash-sidebar {
     position: fixed;

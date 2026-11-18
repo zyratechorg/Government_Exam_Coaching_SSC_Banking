@@ -715,6 +715,92 @@
       updateVoicesSlider();
     }
 
+    // 9B. 3D Coverflow Testimonials (results.html Section 04 - #voicesCoverflowStage)
+    const vcfStage = document.getElementById('voicesCoverflowStage') || document.querySelector('[data-vcf-stage]');
+    if (vcfStage) {
+      const vcfCards = Array.from(vcfStage.querySelectorAll('[data-vcf-card]'));
+      const vcfPrev = vcfStage.querySelector('[data-vcf-prev]');
+      const vcfNext = vcfStage.querySelector('[data-vcf-next]');
+      const vcfDots = Array.from(vcfStage.querySelectorAll('[data-vcf-dot]'));
+      let vcfActive = 0;
+
+      function updateVcfCoverflow() {
+        const total = vcfCards.length;
+        if (total === 0) return;
+        const prevIdx = (vcfActive - 1 + total) % total;
+        const nextIdx = (vcfActive + 1) % total;
+
+        vcfCards.forEach((card, idx) => {
+          card.classList.remove('is-active', 'is-prev', 'is-next', 'is-far-prev', 'is-far-next');
+          if (idx === vcfActive) {
+            card.classList.add('is-active');
+          } else if (idx === prevIdx) {
+            card.classList.add('is-prev');
+          } else if (idx === nextIdx) {
+            card.classList.add('is-next');
+          } else {
+            card.classList.add('is-far-next');
+          }
+        });
+
+        vcfDots.forEach((dot, idx) => {
+          const isActive = idx === vcfActive;
+          dot.classList.toggle('active', isActive);
+          dot.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        });
+      }
+
+      if (vcfPrev) {
+        vcfPrev.addEventListener('click', (e) => {
+          e.preventDefault();
+          vcfActive = (vcfActive - 1 + vcfCards.length) % vcfCards.length;
+          updateVcfCoverflow();
+        });
+      }
+
+      if (vcfNext) {
+        vcfNext.addEventListener('click', (e) => {
+          e.preventDefault();
+          vcfActive = (vcfActive + 1) % vcfCards.length;
+          updateVcfCoverflow();
+        });
+      }
+
+      vcfCards.forEach((card, idx) => {
+        card.addEventListener('click', () => {
+          if (idx !== vcfActive) {
+            vcfActive = idx;
+            updateVcfCoverflow();
+          }
+        });
+      });
+
+      vcfDots.forEach((dot, idx) => {
+        dot.addEventListener('click', (e) => {
+          e.preventDefault();
+          vcfActive = idx;
+          updateVcfCoverflow();
+        });
+      });
+
+      let vcfTouchX = 0;
+      vcfStage.addEventListener('touchstart', (e) => {
+        vcfTouchX = e.changedTouches[0].screenX;
+      }, { passive: true });
+
+      vcfStage.addEventListener('touchend', (e) => {
+        const diff = vcfTouchX - e.changedTouches[0].screenX;
+        if (Math.abs(diff) > 45) {
+          vcfActive = diff > 0
+            ? (vcfActive + 1) % vcfCards.length
+            : (vcfActive - 1 + vcfCards.length) % vcfCards.length;
+          updateVcfCoverflow();
+        }
+      }, { passive: true });
+
+      updateVcfCoverflow();
+    }
+
     // 10. FAQ Accordion (contact.html)
     const faqAccordion = document.getElementById('contactFaqAccordion');
     if (faqAccordion) {
