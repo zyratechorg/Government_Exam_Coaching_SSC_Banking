@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard – Government Exam Coaching – SSC &amp; Banking</title>
+  <meta name="description" content="Personalized Student Dashboard for SSC and Banking aspirants: track course progress, live class schedules, CBT mock test scores, and study materials." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+  <link rel="stylesheet" href="assets/css/dashboard.css" />
+</head>
+<body>
+
+  <div class="dashboard-layout">
+    <!-- Mobile Sidebar Backdrop -->
+    <div class="dash-sidebar-backdrop"></div>
+
+    <!-- Collapsible Left Academic Sidebar -->
+    <aside class="dash-sidebar" aria-label="Student Dashboard Sidebar">
+      <div class="dash-sidebar-header">
+        <a href="index.html" class="brand-logo" aria-label="GovExam Academy Home">
+          <img src="assets/images/logo.png" alt="GovExam Academy Logo" class="brand-logo-icon" width="52" height="40" />
+          <div class="brand-text">
+            <span class="brand-name">GovExam Academy</span>
+            <span class="brand-descriptor">STUDENT PORTAL</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="dash-student-mini">
+        <div class="dash-avatar-circle">ST</div>
+        <div class="dash-student-mini-info">
+          <div style="font-weight:700;font-size:0.9rem;color:#FFFFFF;" data-student-name>Student Aspirant</div>
+          <div style="font-size:0.75rem;color:#93C5FD;">SSC CGL &amp; SBI PO Track</div>
+        </div>
+      </div>
+
+      <nav class="dash-nav" aria-label="Dashboard Sections">
+        <button type="button" class="dash-nav-btn active" data-dash-nav="dash-overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span class="dash-nav-label">Overview</span>
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-nav="dash-courses">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span class="dash-nav-label">My Courses</span>
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-nav="dash-materials">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span class="dash-nav-label">Study Materials</span>
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-nav="dash-mocks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span class="dash-nav-label">Mock Tests</span>
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-nav="dash-performance">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          <span class="dash-nav-label">Performance</span>
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-nav="dash-schedule">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span class="dash-nav-label">Class Schedule</span>
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-nav="dash-results">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          <span class="dash-nav-label">Results</span>
+        </button>
+        <button type="button" class="dash-nav-btn" data-dash-nav="dash-profile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span class="dash-nav-label">My Profile</span>
+        </button>
+      </nav>
+
+      <div class="dash-sidebar-footer">
+        <div class="dash-sidebar-tools">
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Theme" title="Toggle Theme">
+            <span class="theme-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            <span class="theme-label">Dark</span>
+          </button>
+          <button type="button" class="icon-btn" data-rtl-toggle aria-label="Toggle RTL" title="Toggle Right-to-Left / Left-to-Right">
+            <span class="rtl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4m0 0l4-4M4 7l4 4"/><path d="M4 17h16m0 0l-4-4m4 4l-4 4"/></svg></span>
+            <span class="rtl-label">RTL</span>
+          </button>
+        </div>
+
+        <button type="button" class="dash-nav-btn" data-dash-nav="logout" onclick="window.location.href='index.html'" aria-label="Logout and return to Home 1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          <span class="dash-nav-label">Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Standalone Content Area -->
+    <div class="dash-main">
+      <!-- Top Header Bar with Sidebar Collapse & TOP RIGHT Theme/RTL Controls -->
+      <header class="dash-topbar">
+        <div class="dash-topbar-start">
+          <button type="button" class="icon-btn" data-dash-collapse aria-label="Toggle Sidebar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            <span>Menu</span>
+          </button>
+          <a href="index.html" class="btn btn-secondary btn-sm">&larr; Main Website</a>
+        </div>
+
+        <!-- Mandatory Top-Right Theme & RTL Controls -->
+        <div class="dash-topbar-end">
+          <a href="mock-tests.html" class="btn btn-primary btn-sm">Launch CBT Engine</a>
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Theme" title="Toggle Theme">
+            <span class="theme-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+            <span class="theme-label">Dark</span>
+          </button>
+          <button type="button" class="icon-btn" data-rtl-toggle aria-label="Toggle RTL" title="Toggle Right-to-Left / Left-to-Right">
+            <span class="rtl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4m0 0l4-4M4 7l4 4"/><path d="M4 17h16m0 0l-4-4m4 4l-4 4"/></svg></span>
+            <span class="rtl-label">RTL</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Interactive Action Toast Banner -->
+      <div id="dashActionToast" style="display:none;position:fixed;bottom:1.5rem;inset-inline-end:1.5rem;z-index:2500;padding:1rem 1.35rem;border-radius:12px;background:var(--deep-forest);color:#FFFFFF;font-weight:600;box-shadow:var(--shadow-lg);border:1px solid var(--fresh-green);"></div>
+
+      <main class="dash-content">
+        <!-- ================================================================
+             1. DASHBOARD OVERVIEW (6 METRIC CARDS)
+             ================================================================ -->
+        <section class="dash-section-block is-active" id="dash-overview">
+          <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.5rem;">
+            <div>
+              <span class="eyebrow" style="margin-bottom:0.4rem;">2026–27 ACADEMIC SESSION (SAMPLE DATA)</span>
+              <h1 style="font-size:clamp(1.65rem,2.6vw,2.2rem);">Welcome Back, <span data-student-name>Student!</span></h1>
+            </div>
+            <div style="font-size:0.88rem;color:var(--text-muted);font-weight:600;">
+              Target Streams: <strong>SSC CGL Tier-I/II &amp; SBI PO</strong>
+            </div>
+          </div>
+
+          <!-- 6 Well-Aligned Metric Cards -->
+          <div class="dash-metrics-grid">
+            <article class="dash-metric-card">
+              <div>
+                <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;">Enrolled Courses</div>
+                <div class="dash-metric-value">04</div>
+                <div style="font-size:0.8rem;color:var(--emerald-green);font-weight:600;">SSC CGL, SBI PO, Reasoning &amp; GK</div>
+              </div>
+              <div class="dash-metric-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </div>
+            </article>
+
+            <article class="dash-metric-card">
+              <div>
+                <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;">Completed Lessons</div>
+                <div class="dash-metric-value">148</div>
+                <div style="font-size:0.8rem;color:var(--emerald-green);font-weight:600;">+12 Lectures This Week</div>
+              </div>
+              <div class="dash-metric-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+            </article>
+
+            <article class="dash-metric-card">
+              <div>
+                <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;">Upcoming Classes</div>
+                <div class="dash-metric-value">03 Today</div>
+                <div style="font-size:0.8rem;color:var(--emerald-green);font-weight:600;">Next: 6:00 PM Advance Maths</div>
+              </div>
+              <div class="dash-metric-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>
+              </div>
+            </article>
+
+            <article class="dash-metric-card">
+              <div>
+                <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;">Pending Mock Tests</div>
+                <div class="dash-metric-value">05 Tests</div>
+                <div style="font-size:0.8rem;color:var(--emerald-green);font-weight:600;">2 Full-Length + 3 Sectionals</div>
+              </div>
+              <div class="dash-metric-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+            </article>
+
+            <article class="dash-metric-card">
+              <div>
+                <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;">Average Test Score</div>
+                <div class="dash-metric-value">146.5 / 200</div>
+                <div style="font-size:0.8rem;color:var(--emerald-green);font-weight:600;">87.4% Overall Accuracy</div>
+              </div>
+              <div class="dash-metric-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              </div>
+            </article>
+
+            <article class="dash-metric-card">
+              <div>
+                <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;">Overall Learning Progress</div>
+                <div class="dash-metric-value">74%</div>
+                <div style="font-size:0.8rem;color:var(--emerald-green);font-weight:600;">On Track for Exam Schedule</div>
+              </div>
+              <div class="dash-metric-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tab 1 Related Section: Academic Milestone Actions & Quick Ecosystem -->
+          <div class="dash-related-subgroup">
+            <div class="dash-panel-header">
+              <div>
+                <span class="card-tag" style="margin-bottom:0.35rem;display:inline-block;">OVERVIEW QUICK ACTIONS</span>
+                <h3 style="font-size:1.25rem;font-weight:800;">Recommended Student Ecosystem &amp; Quick Desks</h3>
+                <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0;">Quick-access academic support services, faculty doubt slots, and study cubicles linked to your active cohort.</p>
+              </div>
+            </div>
+            <div class="grid-4" style="align-items:stretch;">
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <span class="card-tag">1-on-1 Mentorship</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Faculty Doubt Clearing Desk</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Schedule 15-minute one-on-one sessions with senior faculty to analyze weak areas in Quant or Reasoning.
+                  </p>
+                </div>
+                <a href="contact.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Book Doubt Slot &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <span class="card-tag">CBT Mocks</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Full-Length CBT Mock Engine</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Simulate real SSC CGL &amp; SBI PO test conditions with timed sectional locks and percentile diagnostics.
+                  </p>
+                </div>
+                <a href="mock-tests.html" class="btn btn-primary btn-sm btn-block" style="margin-top:auto;">Launch Mock Test &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    </div>
+                    <span class="card-tag">Book Bundles</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Printed Theory &amp; PYQ Kits</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Order 2026 edition reference books with chapter-wise theory and 10-year shift-wise solved papers.
+                  </p>
+                </div>
+                <a href="products.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Explore Book Kits &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <span class="card-tag">Study Spaces</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Silent Reading Library Cubicles</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Reserve an air-conditioned personal study desk with high-speed internet for daily 6-hour self-study routines.
+                  </p>
+                </div>
+                <a href="contact.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Campus Location &rarr;</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             2. MY COURSES (4 ENROLLED COURSE CARDS)
+             ================================================================ -->
+        <section class="dash-section-block" id="dash-courses">
+          <div class="dash-panel">
+            <div class="dash-panel-header">
+              <div>
+                <h2 style="font-size:1.3rem;">My Enrolled Courses</h2>
+                <p style="font-size:0.86rem;color:var(--text-muted);">Resume your video lectures and smartboard notes where you left off.</p>
+              </div>
+              <a href="courses.html" class="btn btn-secondary btn-sm">Browse More Courses</a>
+            </div>
+
+            <div class="grid-4">
+              <article class="acad-card" style="padding:1.25rem;">
+                <div class="card-meta-row"><span>SSC Graduate Track</span></div>
+                <h3 class="acad-card-title" style="font-size:1.1rem;">SSC CGL Tier I + II Complete</h3>
+                <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.5rem;">Instructor: [Quant &amp; Advance Maths Lead]</p>
+                <div style="display:flex;justify-content:space-between;font-size:0.8rem;font-weight:700;">
+                  <span>Progress</span><span>78%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width:78%;"></div></div>
+                <p style="font-size:0.82rem;margin-block:0.5rem 1rem;"><strong>Next Lesson:</strong> Circle Chord &amp; Tangent Properties</p>
+                <button type="button" class="btn btn-primary btn-sm btn-block" style="margin-top:auto;" data-dash-action="Resuming Lesson: Circle Chord & Tangent Properties (SSC CGL Module 14)...">Continue Learning</button>
+              </article>
+
+              <article class="acad-card" style="padding:1.25rem;">
+                <div class="card-meta-row"><span>Banking Officer Track</span></div>
+                <h3 class="acad-card-title" style="font-size:1.1rem;">SBI PO Prelims + Mains Batch</h3>
+                <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.5rem;">Instructor: [Banking &amp; DI Specialist]</p>
+                <div style="display:flex;justify-content:space-between;font-size:0.8rem;font-weight:700;">
+                  <span>Progress</span><span>64%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width:64%;"></div></div>
+                <p style="font-size:0.82rem;margin-block:0.5rem 1rem;"><strong>Next Lesson:</strong> Missing Radar &amp; Caselet DI Set-4</p>
+                <button type="button" class="btn btn-primary btn-sm btn-block" style="margin-top:auto;" data-dash-action="Resuming Lesson: Missing Radar & Caselet DI Set-4 (SBI PO Mains)...">Continue Learning</button>
+              </article>
+
+              <article class="acad-card" style="padding:1.25rem;">
+                <div class="card-meta-row"><span>Logical Puzzles Module</span></div>
+                <h3 class="acad-card-title" style="font-size:1.1rem;">Mains Reasoning &amp; Seating Mastery</h3>
+                <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.5rem;">Instructor: [Reasoning Department Head]</p>
+                <div style="display:flex;justify-content:space-between;font-size:0.8rem;font-weight:700;">
+                  <span>Progress</span><span>82%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width:82%;"></div></div>
+                <p style="font-size:0.82rem;margin-block:0.5rem 1rem;"><strong>Next Lesson:</strong> Concentric Circular Arrangement</p>
+                <button type="button" class="btn btn-primary btn-sm btn-block" style="margin-top:auto;" data-dash-action="Resuming Lesson: Concentric Circular Arrangement (Reasoning Module 19)...">Continue Learning</button>
+              </article>
+
+              <article class="acad-card" style="padding:1.25rem;">
+                <div class="card-meta-row"><span>GA &amp; Financial Capsule</span></div>
+                <h3 class="acad-card-title" style="font-size:1.1rem;">Indian Polity &amp; RBI Policy Batch</h3>
+                <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.5rem;">Instructor: [General &amp; Banking Awareness Lead]</p>
+                <div style="display:flex;justify-content:space-between;font-size:0.8rem;font-weight:700;">
+                  <span>Progress</span><span>71%</span>
+                </div>
+                <div class="progress-track"><div class="progress-fill" style="width:71%;"></div></div>
+                <p style="font-size:0.82rem;margin-block:0.5rem 1rem;"><strong>Next Lesson:</strong> Parliamentary Committees &amp; Budget</p>
+                <button type="button" class="btn btn-primary btn-sm btn-block" style="margin-top:auto;" data-dash-action="Resuming Lesson: Parliamentary Committees & Budget (Polity Module 11)...">Continue Learning</button>
+              </article>
+            </div>
+          </div>
+
+          <!-- Tab 2 Related Section: Recommended Course Extensions & Electives -->
+          <div class="dash-related-subgroup">
+            <div class="dash-panel-header">
+              <div>
+                <span class="card-tag" style="margin-bottom:0.35rem;display:inline-block;">COURSE EXTENSIONS</span>
+                <h3 style="font-size:1.25rem;font-weight:800;">Recommended Advanced Add-Ons &amp; Elective Batches</h3>
+                <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0;">Specialized booster modules and skill certifications designed to complement your primary exam syllabus.</p>
+              </div>
+            </div>
+            <div class="grid-4" style="align-items:stretch;">
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    </div>
+                    <span class="card-tag">Advance Maths</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">SSC Tier-II Advance Maths Booster</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Intensive Geometry, Coordinate, Trigonometry &amp; Algebra problem-solving sprints for SSC CGL Tier-II aspirants.
+                  </p>
+                </div>
+                <a href="courses.html#ssc-courses" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">View Module &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                    </div>
+                    <span class="card-tag">Data Interpretation</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Banking High-Level DI Mastery</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Master Caselet, Missing, Radar, and Multi-Table DI sets commonly asked in SBI PO &amp; IBPS PO Mains shifts.
+                  </p>
+                </div>
+                <a href="courses.html#banking-courses" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">View Module &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <span class="card-tag">Computer &amp; Typing</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Computer &amp; Typing Certification</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Daily timed typing drills plus 15 module lectures covering hardware, MS Office, and networking basics.
+                  </p>
+                </div>
+                <a href="courses.html#ssc-courses" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">View Module &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                    </div>
+                    <span class="card-tag">General Awareness</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Current Affairs &amp; Banking Capsule</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Monthly curated current events, Union Budget highlights, and RBI circular summaries with practice quizzes.
+                  </p>
+                </div>
+                <a href="courses.html#banking-courses" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">View Module &rarr;</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             3. MOCK TESTS (4 CARDS)
+             ================================================================ -->
+        <section class="dash-section-block" id="dash-mocks">
+          <div class="dash-panel">
+            <div class="dash-panel-header">
+              <div>
+                <h2 style="font-size:1.3rem;">Mock Tests &amp; Assessments</h2>
+                <p style="font-size:0.86rem;color:var(--text-muted);">Available, completed, and upcoming CBT assessments.</p>
+              </div>
+              <a href="mock-tests.html#cbtExamEngine" class="btn btn-primary btn-sm">Open Full CBT Simulator</a>
+            </div>
+
+            <div class="grid-4">
+              <article class="acad-card" style="padding:1.25rem;">
+                <span class="card-tag" style="background:var(--bg-mint);color:var(--primary-green);width:fit-content;margin-bottom:0.5rem;">Available Now</span>
+                <h3 class="acad-card-title" style="font-size:1.05rem;">SSC CGL Tier-I All-India Mock #14</h3>
+                <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:0.75rem;">Duration: 60 Mins | 100 Questions | 200 Marks</p>
+                <p style="font-size:0.82rem;margin-bottom:1rem;"><strong>Previous Mock Score:</strong> 148.5 / 200 (93.8%ile)</p>
+                <a href="mock-tests.html#cbtExamEngine" class="btn btn-primary btn-sm btn-block" style="margin-top:auto;">Attempt Test</a>
+              </article>
+
+              <article class="acad-card" style="padding:1.25rem;">
+                <span class="card-tag" style="background:var(--bg-mint);color:var(--primary-green);width:fit-content;margin-bottom:0.5rem;">Available Now</span>
+                <h3 class="acad-card-title" style="font-size:1.05rem;">SBI PO Prelims Speed Mock #09</h3>
+                <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:0.75rem;">Duration: 60 Mins (20-20-20 Lock) | 100 Marks</p>
+                <p style="font-size:0.82rem;margin-bottom:1rem;"><strong>Previous Mock Score:</strong> 68.25 / 100 (91.4%ile)</p>
+                <a href="mock-tests.html#cbtExamEngine" class="btn btn-primary btn-sm btn-block" style="margin-top:auto;">Attempt Test</a>
+              </article>
+
+              <article class="acad-card" style="padding:1.25rem;">
+                <span class="card-tag" style="width:fit-content;margin-bottom:0.5rem;">Completed</span>
+                <h3 class="acad-card-title" style="font-size:1.05rem;">SSC CGL Tier-II Paper-I Mock #06</h3>
+                <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:0.75rem;">Duration: 150 Mins | 390 Marks + Computer</p>
+                <p style="font-size:0.82rem;margin-bottom:1rem;"><strong>Recorded Score:</strong> 318 / 390 (Accuracy: 89%)</p>
+                <button type="button" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;" data-dash-action="Opening Solution Sheet & Time Analysis for SSC CGL Tier-II Mock #06...">Review Solutions</button>
+              </article>
+
+              <article class="acad-card" style="padding:1.25rem;">
+                <span class="card-tag" style="background:var(--gold-light);color:#0A2540;width:fit-content;margin-bottom:0.5rem;">Upcoming Sunday</span>
+                <h3 class="acad-card-title" style="font-size:1.05rem;">IBPS PO Mains Full Marathon #04</h3>
+                <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:0.75rem;">Duration: 180 Mins + 30 Mins Descriptive</p>
+                <p style="font-size:0.82rem;margin-bottom:1rem;"><strong>Window:</strong> Sunday, 9:00 AM – 9:00 PM</p>
+                <button type="button" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;" data-dash-action="Reminder Set! You will be notified 30 minutes before IBPS PO Mains Marathon #04.">Set Reminder</button>
+              </article>
+            </div>
+          </div>
+
+          <!-- Tab 3 Related Section: Micro-Sectional Speed Drills & Topic Tests -->
+          <div class="dash-related-subgroup">
+            <div class="dash-panel-header">
+              <div>
+                <span class="card-tag" style="margin-bottom:0.35rem;display:inline-block;">TIMED SPEED SPRINTS</span>
+                <h3 style="font-size:1.25rem;font-weight:800;">Recommended Micro-Sectional Speed Drills</h3>
+                <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0;">Targeted 15-minute speed tests designed to sharpen sectional accuracy and boost overall mock percentiles.</p>
+              </div>
+            </div>
+            <div class="grid-4" style="align-items:stretch;">
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    </div>
+                    <span class="card-tag">10 Mins Speed</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Quant Calculation Speed Sprint</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    15 rapid-fire questions covering Simplification, Approximation &amp; Quadratic Equations to build mental maths speed.
+                  </p>
+                </div>
+                <a href="mock-tests.html#cbtExamEngine" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Attempt Sprint &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/></svg>
+                    </div>
+                    <span class="card-tag">12 Mins Logic</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Reasoning Syllogism Blitz</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    20 rapid questions targeting only-a-few syllogisms and coded inequalities with instant graphical solutions.
+                  </p>
+                </div>
+                <a href="mock-tests.html#cbtExamEngine" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Attempt Sprint &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                    </div>
+                    <span class="card-tag">15 Mins Verbal</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">English Cloze &amp; Error Spotting</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    TCS pattern-matched grammatical error spotting drills with detailed rule explanations and vocabulary hints.
+                  </p>
+                </div>
+                <a href="mock-tests.html#cbtExamEngine" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Attempt Sprint &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <span class="card-tag">8 Mins GA</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Banking &amp; Static GK Quick Quiz</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    25 high-probability questions covering national schemes, monetary policies, and recent appointments.
+                  </p>
+                </div>
+                <a href="mock-tests.html#cbtExamEngine" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Attempt Sprint &rarr;</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             4. PERFORMANCE ANALYTICS (INTERACTIVE CHARTS)
+             ================================================================ -->
+        <section class="dash-section-block" id="dash-performance">
+          <div class="grid-2">
+            <!-- Chart 1: Weekly Test Scores & Improvement -->
+            <div class="dash-panel">
+              <div class="dash-panel-header">
+                <div>
+                  <h2 style="font-size:1.2rem;">Weekly Mock Test Score Progression</h2>
+                  <p style="font-size:0.82rem;color:var(--text-muted);">SSC CGL Tier-I Normalized Score (Out of 200)</p>
+                </div>
+                <span class="card-tag" style="background:var(--bg-mint);color:var(--primary-green);">+28.5 Marks Gain</span>
+              </div>
+
+              <div class="chart-bars-wrap" aria-label="Weekly Test Score Bar Chart">
+                <div class="chart-bar-col">
+                  <span class="chart-bar-val">118</span>
+                  <div class="chart-bar-pillar" style="height:59%;"></div>
+                  <span class="chart-bar-label">Wk 1</span>
+                </div>
+                <div class="chart-bar-col">
+                  <span class="chart-bar-val">124</span>
+                  <div class="chart-bar-pillar" style="height:62%;"></div>
+                  <span class="chart-bar-label">Wk 2</span>
+                </div>
+                <div class="chart-bar-col">
+                  <span class="chart-bar-val">131</span>
+                  <div class="chart-bar-pillar" style="height:66%;"></div>
+                  <span class="chart-bar-label">Wk 3</span>
+                </div>
+                <div class="chart-bar-col">
+                  <span class="chart-bar-val">136</span>
+                  <div class="chart-bar-pillar" style="height:68%;"></div>
+                  <span class="chart-bar-label">Wk 4</span>
+                </div>
+                <div class="chart-bar-col">
+                  <span class="chart-bar-val">142</span>
+                  <div class="chart-bar-pillar" style="height:71%;"></div>
+                  <span class="chart-bar-label">Wk 5</span>
+                </div>
+                <div class="chart-bar-col">
+                  <span class="chart-bar-val">146.5</span>
+                  <div class="chart-bar-pillar" style="height:76%;"></div>
+                  <span class="chart-bar-label">Wk 6</span>
+                </div>
+              </div>
+              <div style="margin-top:1rem;font-size:0.84rem;color:var(--text-muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;">
+                <span>Correct vs Incorrect Ratio: <strong>76 Correct : 7 Incorrect</strong></span>
+                <span>Avg Time / Question: <strong>34 Seconds</strong></span>
+              </div>
+            </div>
+
+            <!-- Chart 2: Subject-Wise Accuracy & Time Management -->
+            <div class="dash-panel">
+              <div class="dash-panel-header">
+                <div>
+                  <h2 style="font-size:1.2rem;">Subject-Wise Accuracy &amp; Time Allocation</h2>
+                  <p style="font-size:0.82rem;color:var(--text-muted);">Diagnostic breakdown across 5 core sections</p>
+                </div>
+                <span class="card-tag">87.4% Avg Accuracy</span>
+              </div>
+
+              <div style="display:flex;flex-direction:column;gap:0.85rem;">
+                <div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.85rem;font-weight:700;">
+                    <span>Reasoning Ability (Avg 14m / 25 Qs)</span>
+                    <span style="color:var(--primary-green);">92%</span>
+                  </div>
+                  <div class="progress-track"><div class="progress-fill" style="width:92%;"></div></div>
+                </div>
+                <div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.85rem;font-weight:700;">
+                    <span>English Comprehension (Avg 11m / 25 Qs)</span>
+                    <span style="color:var(--primary-green);">88%</span>
+                  </div>
+                  <div class="progress-track"><div class="progress-fill" style="width:88%;"></div></div>
+                </div>
+                <div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.85rem;font-weight:700;">
+                    <span>Quantitative Aptitude (Avg 22m / 25 Qs)</span>
+                    <span style="color:var(--primary-green);">85%</span>
+                  </div>
+                  <div class="progress-track"><div class="progress-fill" style="width:85%;"></div></div>
+                </div>
+                <div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.85rem;font-weight:700;">
+                    <span>General &amp; Banking Awareness (Avg 7m / 25 Qs)</span>
+                    <span style="color:var(--primary-green);">79%</span>
+                  </div>
+                  <div class="progress-track"><div class="progress-fill" style="width:79%;"></div></div>
+                </div>
+                <div>
+                  <div style="display:flex;justify-content:space-between;font-size:0.85rem;font-weight:700;">
+                    <span>Computer Knowledge (Tier-II Qualifying)</span>
+                    <span style="color:var(--primary-green);">90%</span>
+                  </div>
+                  <div class="progress-track"><div class="progress-fill" style="width:90%;"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4 Related Section: AI Weak-Area Diagnostics & Recommendations -->
+          <div class="dash-related-subgroup">
+            <div class="dash-panel-header">
+              <div>
+                <span class="card-tag" style="margin-bottom:0.35rem;display:inline-block;">PERFORMANCE OPTIMIZATION</span>
+                <h3 style="font-size:1.25rem;font-weight:800;">AI Weak-Area Diagnostics &amp; Faculty Recommendations</h3>
+                <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0;">Algorithmic recommendations generated from your last 4 mock tests to eliminate negative marks.</p>
+              </div>
+            </div>
+            <div class="grid-4" style="align-items:stretch;">
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+                    </div>
+                    <span class="card-tag">Quant Review</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Geometry &amp; Circle Theorems</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Your accuracy in Circle Geometry was 62%. Rewatch Module 14 video backups and re-attempt practice sheet 03.
+                  </p>
+                </div>
+                <a href="courses.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Open Class Video &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <span class="card-tag">Reasoning Speed</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Floor-Based Puzzles Time Gap</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Average time per puzzle was 4m 15s (benchmark: 2m 45s). Solve 5 daily graded puzzle sets to shave 90 seconds.
+                  </p>
+                </div>
+                <a href="mock-tests.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Practice Puzzles &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <span class="card-tag">English Strength</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Reading Comprehension Mastery</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Strong 94% accuracy logged in RC passages. Maintain momentum with 1 daily editorial reading session.
+                  </p>
+                </div>
+                <a href="study-materials.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Read Notes &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <span class="card-tag">Faculty Audit</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">1-on-1 Strategy Mentor Review</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Book a 20-minute score audit with our senior academic mentor to optimize your 60-minute test strategy.
+                  </p>
+                </div>
+                <a href="contact.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Schedule Audit &rarr;</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             5. CLASS SCHEDULE
+             ================================================================ -->
+        <section class="dash-section-block" id="dash-schedule">
+          <div class="dash-panel">
+            <div class="dash-panel-header">
+              <div>
+                <h2 style="font-size:1.3rem;">Live Class &amp; Doubt Session Schedule</h2>
+                <p style="font-size:0.86rem;color:var(--text-muted);">Join interactive smartboard sessions or access recorded replays.</p>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="dash-table">
+                <thead>
+                  <tr>
+                    <th>Date / Day</th>
+                    <th>Time Slot</th>
+                    <th>Subject &amp; Topic</th>
+                    <th>Faculty Wing</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Today</strong></td>
+                    <td>06:00 PM – 07:30 PM</td>
+                    <td>Advance Maths: Circle Secant &amp; Alternate Segment Theorem</td>
+                    <td>[Quant &amp; Geometry Head]</td>
+                    <td><span class="card-tag" style="background:var(--bg-mint);color:var(--primary-green);">Live Soon</span></td>
+                    <td><button type="button" class="btn btn-primary btn-sm" data-dash-action="Launching Live Smartboard Classroom: Advance Maths Circle Theorems...">Join Class</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Today</strong></td>
+                    <td>08:00 PM – 09:15 PM</td>
+                    <td>Banking Mains: 3-Variable Box &amp; Floor Puzzle Drill</td>
+                    <td>[Reasoning Department Head]</td>
+                    <td><span class="card-tag">Scheduled</span></td>
+                    <td><button type="button" class="btn btn-secondary btn-sm" data-dash-action="Class room link verified! Starts at 08:00 PM.">Join Class</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tomorrow</strong></td>
+                    <td>08:30 AM – 10:00 AM</td>
+                    <td>Editorial Reading Comprehension &amp; Tone Detection</td>
+                    <td>[English &amp; Descriptive Head]</td>
+                    <td><span class="card-tag">Scheduled</span></td>
+                    <td><button type="button" class="btn btn-secondary btn-sm" data-dash-action="Added to your morning study calendar!">Join Class</button></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tomorrow</strong></td>
+                    <td>11:00 AM – 12:30 PM</td>
+                    <td>RBI Monetary Policy &amp; Priority Sector Lending Circulars</td>
+                    <td>[Banking Awareness Lead]</td>
+                    <td><span class="card-tag">Scheduled</span></td>
+                    <td><button type="button" class="btn btn-secondary btn-sm" data-dash-action="Added to your morning study calendar!">Join Class</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 5 Related Section: Upcoming Weekend Workshops & Masterclasses -->
+          <div class="dash-related-subgroup">
+            <div class="dash-panel-header">
+              <div>
+                <span class="card-tag" style="margin-bottom:0.35rem;display:inline-block;">WEEKEND MASTERCLASSES</span>
+                <h3 style="font-size:1.25rem;font-weight:800;">Upcoming Special Weekend Workshops &amp; Doubt Clinics</h3>
+                <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0;">Intensive revision marathons, faculty doubt desks, and full-length all-India proctored live tests.</p>
+              </div>
+            </div>
+            <div class="grid-4" style="align-items:stretch;">
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <span class="card-tag">Sunday 9:00 AM</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Sunday All-India Live Marathon</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Compete against 25,000+ aspirants nationwide under real exam timings with All-India rank benchmarking.
+                  </p>
+                </div>
+                <a href="mock-tests.html" class="btn btn-primary btn-sm btn-block" style="margin-top:auto;">Register Slot &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    </div>
+                    <span class="card-tag">Saturday 3:00 PM</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Union Budget &amp; Survey Clinic</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    3-hour specialized live lecture decoding high-probability general awareness and banking questions.
+                  </p>
+                </div>
+                <a href="contact.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Add to Calendar &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <span class="card-tag">Saturday 10:00 AM</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Campus Open Doubt Clinic</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Walk into our academic block for in-person doubt resolution with Quant and Reasoning faculty heads.
+                  </p>
+                </div>
+                <a href="contact.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">View Campus Map &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                    </div>
+                    <span class="card-tag">Sunday 4:00 PM</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Descriptive Writing Seminar</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Structured guidance on essay and precis writing formats with individual evaluation and score feedback.
+                  </p>
+                </div>
+                <a href="courses.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Reserve Seat &rarr;</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             6. STUDY MATERIALS & CAMPUS READING HALL SPOTLIGHT (Photo #24)
+             Image Used: Photo #24 (10 Indian aspirants studying together around large white table in modern library)
+             ================================================================ -->
+        <section class="dash-section-block" id="dash-materials">
+          <div class="dash-panel">
+            <div class="dash-panel-header">
+              <div>
+                <h2 style="font-size:1.3rem;">Bookmarked Study Materials &amp; PYQ Vault</h2>
+                <p style="font-size:0.86rem;color:var(--text-muted);">Quick access to your synced class PDFs, formula sheets, and campus study lounge.</p>
+              </div>
+              <a href="study-materials.html" class="btn btn-secondary btn-sm">Open Full Resource Library</a>
+            </div>
+
+            <div class="service-split-row" style="margin-bottom:1.75rem;">
+              <div class="service-split-media" style="aspect-ratio:16/9;">
+                <img src="images/image-24.png" alt="Ten young Indian male and female aspirants collaborating around a large white group study table in a bright modern library" loading="lazy" width="1024" height="1024" />
+              </div>
+              <div>
+                <span class="card-tag" style="background:var(--bg-mint);color:var(--primary-green);margin-bottom:0.65rem;display:inline-block;">Campus Reading Hall &amp; Peer Group Slot</span>
+                <h3 style="font-size:1.25rem;margin-bottom:0.5rem;">Collaborative Library Table &amp; Digital Notes Synced</h3>
+                <p style="font-size:0.92rem;color:var(--text-muted);margin-bottom:1rem;">
+                  Your student ID grants daily access to our campus group-discussion tables and individual reading cubicles, while all annotated smartboard PDFs are available below.
+                </p>
+                <div class="grid-2" style="gap:0.75rem;">
+                  <button type="button" class="btn btn-primary btn-sm" data-dash-action="Downloading: SSC CGL Tier-II Geometry & Mensuration Formula Sheet (PDF)...">Download Quant Formula PDF</button>
+                  <button type="button" class="btn btn-secondary btn-sm" data-dash-action="Downloading: SBI & IBPS PO 6-Month Banking Awareness Capsule (PDF)...">Download Banking Capsule</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 6 Related Section: Recommended Printed Reference Books & Handbooks -->
+          <div class="dash-related-subgroup">
+            <div class="dash-panel-header">
+              <div>
+                <span class="card-tag" style="margin-bottom:0.35rem;display:inline-block;">PRINTED VAULT</span>
+                <h3 style="font-size:1.25rem;font-weight:800;">Recommended Printed Reference Kits &amp; Handbooks</h3>
+                <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0;">Curated 2026 edition book sets with chapter-wise solved shifts and pocket-sized quick revision formulas.</p>
+              </div>
+            </div>
+            <div class="grid-4" style="align-items:stretch;">
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    </div>
+                    <span class="card-tag">Previous Years</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">SSC CGL 10-Year Solved Shifts</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Shift-wise compiled questions from 2016–2025 with step-by-step methods and short calculation tricks.
+                  </p>
+                </div>
+                <a href="products.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Order Book Kit &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                    </div>
+                    <span class="card-tag">Pocket Notes</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Quant Pocket Formula Handbook</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Spiral-bound quick handbook covering 32 chapters with high-frequency Geometry, Trig, and Algebra formulas.
+                  </p>
+                </div>
+                <a href="products.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Order Handbook &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+                    </div>
+                    <span class="card-tag">Banking Mains</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">500 Caselet DI Compendium</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Advanced Data Interpretation sets curated specifically for SBI PO Mains and RBI Grade B analytical depth.
+                  </p>
+                </div>
+                <a href="products.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Order DI Kit &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </div>
+                    <span class="card-tag">Visual Memory</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Static GK Visual Flashcards</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Color-coded revision cards covering Indian History, Polity Articles, Geography Maps, and Science facts.
+                  </p>
+                </div>
+                <a href="products.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Order Flashcards &rarr;</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             7. RECENT RESULTS LOG
+             ================================================================ -->
+        <section class="dash-section-block" id="dash-results">
+          <div class="dash-panel">
+            <div class="dash-panel-header">
+              <h2 style="font-size:1.25rem;">Recent Assessment Results Log</h2>
+              <span class="card-tag">Last 4 Attempts</span>
+            </div>
+            <ul class="card-feature-list" style="margin-bottom:0;">
+              <li><strong>SSC CGL Tier-I Mock #13:</strong> 148.5 / 200 (93.8 Percentile — Cleared Cut-Off)</li>
+              <li><strong>SBI PO Prelims Speed Test #08:</strong> 68.25 / 100 (91.4 Percentile — Cleared All 3 Sectionals)</li>
+              <li><strong>Advance Maths Geometry Quiz #19:</strong> 46.0 / 50 (95.2% Accuracy)</li>
+              <li><strong>RBI &amp; Banking Awareness Weekly Test:</strong> 38.5 / 50 (88.0% Accuracy)</li>
+            </ul>
+          </div>
+
+          <!-- Tab 7 Related Section: Target Cut-Off Benchmarking & Rank Analytics -->
+          <div class="dash-related-subgroup">
+            <div class="dash-panel-header">
+              <div>
+                <span class="card-tag" style="margin-bottom:0.35rem;display:inline-block;">EXAM BENCHMARKS</span>
+                <h3 style="font-size:1.25rem;font-weight:800;">Target Cut-Off Benchmarking &amp; Rank Analytics</h3>
+                <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0;">Compare your mock test scores against official SSC CGL and Banking cut-offs to track your selection probability.</p>
+              </div>
+            </div>
+            <div class="grid-4" style="align-items:stretch;">
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+                    </div>
+                    <span class="card-tag">UR: 142.5 Target</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">SSC CGL Tier-I Normalization</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Your latest score (148.5) is +6.0 above the projected qualifying cut-off. Focus on Tier-II scoring depth.
+                  </p>
+                </div>
+                <a href="mock-tests.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Score Breakdown &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </div>
+                    <span class="card-tag">3/3 Cleared</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">SBI PO Prelims Benchmarks</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    English: 24.5/30 | Quant: 22.0/35 | Reasoning: 21.75/35. All sectionals safely above historical limits.
+                  </p>
+                </div>
+                <a href="mock-tests.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Sectional Cuts &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                    </div>
+                    <span class="card-tag">Rank: ~4,200</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">All-India Rank Projection</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Projected selection probability is 92.4% across 68,000 active test-takers in our All-India mock series.
+                  </p>
+                </div>
+                <a href="results.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">View Ranks &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                    </div>
+                    <span class="card-tag">Target: 330+</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Tier-II Merit Strategy Plan</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Shift emphasis towards Reasoning Analytical Puzzles and English Grammar to secure top ministry posts.
+                  </p>
+                </div>
+                <a href="courses.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Read Strategy &rarr;</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             8. MY PROFILE (EDITABLE DEMO PROFILE)
+             ================================================================ -->
+        <section class="dash-section-block" id="dash-profile">
+          <div class="dash-panel">
+            <div class="dash-panel-header">
+              <h2 style="font-size:1.25rem;">My Student Profile (Demo Editable)</h2>
+              <span class="card-tag" style="background:var(--bg-mint);color:var(--primary-green);">Active ID: #GEA-2026-842</span>
+            </div>
+            <form id="dashProfileForm">
+              <div class="grid-2" style="gap:0.85rem;">
+                <div class="form-group">
+                  <label class="form-label" for="profFullName">Student Name</label>
+                  <input type="text" id="profFullName" class="form-control" value="Student Aspirant" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="profTargetExam">Primary Target Stream</label>
+                  <select id="profTargetExam" class="form-control">
+                    <option value="SSC CGL & SBI PO">SSC CGL &amp; SBI PO Integrated</option>
+                    <option value="SSC CHSL & MTS">SSC CHSL &amp; MTS Track</option>
+                    <option value="IBPS PO & Clerk">IBPS PO &amp; Clerk Track</option>
+                    <option value="RBI Grade B">RBI Grade B Foundation</option>
+                  </select>
+                </div>
+              </div>
+              <div id="profSaveNotice" style="display:none;padding:0.7rem 0.95rem;border-radius:8px;background:var(--bg-mint);color:var(--primary-green);font-weight:700;font-size:0.85rem;margin-bottom:0.85rem;">
+                Profile preferences updated successfully!
+              </div>
+              <button type="submit" class="btn btn-primary btn-sm">Save Profile Changes</button>
+            </form>
+          </div>
+
+          <!-- Tab 8 Related Section: Enrolment Credentials & Exam Verification -->
+          <div class="dash-related-subgroup">
+            <div class="dash-panel-header">
+              <div>
+                <span class="card-tag" style="margin-bottom:0.35rem;display:inline-block;">STUDENT IDENTITY</span>
+                <h3 style="font-size:1.25rem;font-weight:800;">Enrolment Credentials &amp; Exam Verification</h3>
+                <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:0;">Review your verified student registration details, exam cycle approvals, and classroom batch assignments.</p>
+              </div>
+            </div>
+            <div class="grid-4" style="align-items:stretch;">
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><line x1="15" y1="8" x2="17" y2="8"/><line x1="15" y1="12" x2="17" y2="12"/><line x1="7" y1="16" x2="17" y2="16"/></svg>
+                    </div>
+                    <span class="card-tag">RFID #842</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Academy Digital ID Card</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Scan at reception for biometric attendance, CBT computer allocation, and automated library cubicle access.
+                  </p>
+                </div>
+                <a href="contact.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">ID Card Details &rarr;</a>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                    </div>
+                    <span class="card-tag">Final Year B.Com</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Graduation Eligibility Status</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Verified for SSC CGL 2026, SBI PO 2026, and IBPS PO cycles with age eligibility confirmation.
+                  </p>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;" data-dash-action="Academic verification certificate is valid through December 2026.">Verify Certificate &rarr;</button>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    </div>
+                    <span class="card-tag">Batch: Alpha-01</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Classroom Batch Allocation</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Classroom Session: Morning 08:30 AM – 12:30 PM | CBT Terminal Lab Shift: Sunday 10:00 AM.
+                  </p>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;" data-dash-action="Morning classroom slot confirmed. Seat allocation #Desk-19.">View Batch Info &rarr;</button>
+              </article>
+
+              <article class="dash-panel" style="display:flex;flex-direction:column;justify-content:space-between;border-radius:16px;">
+                <div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+                    <div style="width:42px;height:42px;border-radius:12px;background:rgba(37, 99, 235, 0.12);color:var(--emerald-green);display:flex;align-items:center;justify-content:center;">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    </div>
+                    <span class="card-tag">2FA Active</span>
+                  </div>
+                  <h4 style="font-size:1.05rem;font-weight:800;margin-bottom:0.4rem;line-height:1.3;">Portal Security &amp; Passcode</h4>
+                  <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;margin-bottom:1rem;">
+                    Two-factor authentication active with registered mobile. Last security review performed 14 days ago.
+                  </p>
+                </div>
+                <a href="login.html" class="btn btn-secondary btn-sm btn-block" style="margin-top:auto;">Security Settings &rarr;</a>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Minimal Dashboard Bottom Bar -->
+      <div style="padding:1.5rem 2rem;text-align:center;font-size:0.82rem;color:var(--text-muted);border-top:1px solid var(--border-subtle);background:var(--bg-alt);">
+        &copy; 2026 GovExam Academy – Student Portal. All rights reserved.
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+  <!-- Fixed Floating Drop to Top Button -->
+  <button type="button" class="drop-to-top-btn" id="dropToTopBtn" data-back-to-top aria-label="Drop to top of page" title="Drop to top of page">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+</body>
+</html>

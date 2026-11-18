@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration – Government Exam Coaching – SSC &amp; Banking</title>
+  <meta name="description" content="Create your student account to enrol in SSC and Banking coaching programs, access study materials, and attempt CBT mock tests." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body class="auth-standalone-body">
+
+  <!-- Top Right Theme & RTL Controls -->
+  <div class="auth-top-controls" aria-label="Appearance and Direction Controls">
+    <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Theme" title="Toggle Theme">
+      <span class="theme-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+      <span class="theme-label">Dark</span>
+    </button>
+    <button type="button" class="icon-btn" data-rtl-toggle aria-label="Toggle RTL" title="Toggle Right-to-Left / Left-to-Right">
+      <span class="rtl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4m0 0l4-4M4 7l4 4"/><path d="M4 17h16m0 0l-4-4m4 4l-4 4"/></svg></span>
+      <span class="rtl-label">RTL</span>
+    </button>
+  </div>
+
+  <!-- Centered Professional Registration Card -->
+  <main class="auth-card register-card" aria-labelledby="registerHeading">
+    <div class="auth-brand-header">
+      <a href="index.html" class="brand-logo" aria-label="Return to Home">
+        <img src="assets/images/logo.png" alt="GovExam Academy Logo" class="brand-logo-icon" width="52" height="40" />
+        <div class="brand-text" style="text-align:start;">
+          <span class="brand-name">GovExam Academy</span>
+          <span class="brand-descriptor">SSC &amp; BANKING ACADEMY</span>
+        </div>
+      </a>
+      <h1 id="registerHeading" style="font-size:1.65rem;margin-bottom:0.35rem;">Create Your Aspirant Account</h1>
+      <p style="font-size:0.92rem;color:var(--text-muted);">
+        Register for personalized SSC and Banking course access, study materials, and CBT mock analytics.
+      </p>
+    </div>
+
+    <form id="registerForm" novalidate>
+      <div class="form-group">
+        <label class="form-label" for="regName">Full Name *</label>
+        <input type="text" id="regName" name="fullName" class="form-control" placeholder="Enter your full name" required />
+        <span class="form-error">Please enter your full name (minimum 3 characters).</span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="regEmail">Email Address *</label>
+        <input type="email" id="regEmail" name="email" class="form-control" placeholder="aspirant@example.com" required />
+        <span class="form-error">Please enter a valid email address.</span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="regMobile">Mobile Number *</label>
+        <input type="tel" id="regMobile" name="mobile" class="form-control" placeholder="+91 98765 43210" required />
+        <span class="form-error">Please enter a valid 10-digit mobile number.</span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="regExam">Interested Examination *</label>
+        <select id="regExam" name="interestedExam" class="form-control" required>
+          <option value="">Select Target Exam</option>
+          <option value="SSC CGL">SSC CGL (Graduate Level)</option>
+          <option value="SSC CHSL">SSC CHSL (10+2 Level)</option>
+          <option value="SSC MTS">SSC MTS &amp; Havaldar</option>
+          <option value="SSC GD">SSC GD Constable / CPO</option>
+          <option value="SBI PO &amp; Clerk">SBI PO &amp; SBI Clerk</option>
+          <option value="IBPS PO &amp; Clerk">IBPS PO &amp; IBPS Clerk</option>
+          <option value="RBI Grade B">RBI Grade B Foundation</option>
+        </select>
+        <span class="form-error">Please select your target examination.</span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="regCourse">Interested Course *</label>
+        <select id="regCourse" name="interestedCourse" class="form-control" required>
+          <option value="">Select Preferred Course</option>
+          <option value="SSC CGL Complete Preparation">SSC CGL Complete Preparation</option>
+          <option value="SSC CHSL Preparation">SSC CHSL Preparation</option>
+          <option value="SSC MTS &amp; GD Target Batch">SSC MTS &amp; GD Target Batch</option>
+          <option value="SBI PO Complete Preparation">SBI PO Complete Preparation</option>
+          <option value="IBPS PO &amp; Clerk Integrated">IBPS PO &amp; Clerk Integrated Batch</option>
+          <option value="RBI Grade B Foundation">RBI Grade B Foundation</option>
+          <option value="Banking Foundation Program">Banking Foundation Program</option>
+        </select>
+        <span class="form-error">Please select your preferred course.</span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="regPassword">Password *</label>
+        <div class="password-field-wrap">
+          <input type="password" id="regPassword" name="password" class="form-control" placeholder="Min. 6 characters" required />
+          <button type="button" class="password-toggle-btn" data-toggle-password="regPassword" aria-label="Toggle password visibility" title="Show or hide password">
+            <svg class="eye-show" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <svg class="eye-hide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" style="display:none;" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+          </button>
+        </div>
+        <span class="form-error">Password must be at least 6 characters.</span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="regConfirmPassword">Confirm Password *</label>
+        <div class="password-field-wrap">
+          <input type="password" id="regConfirmPassword" name="confirmPassword" class="form-control" placeholder="Re-enter password" required />
+          <button type="button" class="password-toggle-btn" data-toggle-password="regConfirmPassword" aria-label="Toggle password visibility" title="Show or hide password">
+            <svg class="eye-show" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <svg class="eye-hide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" style="display:none;" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+          </button>
+        </div>
+        <span class="form-error">Passwords must match.</span>
+      </div>
+
+      <div class="form-group" style="margin-bottom:1.35rem;">
+        <label style="display:flex;align-items:flex-start;gap:0.55rem;font-size:0.875rem;cursor:pointer;">
+          <input type="checkbox" id="regTerms" name="terms" style="width:17px;height:17px;margin-top:3px;accent-color:var(--primary-green);flex-shrink:0;" required />
+          <span>I agree to the Academic Portal Terms &amp; Conditions and consent to receive batch schedule updates. *</span>
+        </label>
+        <span class="form-error">Please accept the Terms and Conditions to continue.</span>
+      </div>
+
+      <div id="registerSuccessBox" style="display:none;padding:0.9rem 1rem;border-radius:10px;background:var(--bg-mint);color:var(--primary-green);font-weight:700;font-size:0.9rem;margin-bottom:1.15rem;text-align:center;">
+        Account created successfully (Demo)! Launching your personalized Student Dashboard...
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-lg btn-block" style="margin-bottom:1.25rem;">
+        Create Account
+      </button>
+
+      <div style="text-align:center;font-size:0.9rem;color:var(--text-muted);padding-top:1rem;border-top:1px solid var(--border-subtle);">
+        Already have a student account?
+        <a href="login.html" style="color:var(--emerald-green);font-weight:700;margin-inline-start:0.25rem;">Login Here</a>
+      </div>
+    </form>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <!-- Fixed Floating Drop to Top Button -->
+  <button type="button" class="drop-to-top-btn" id="dropToTopBtn" data-back-to-top aria-label="Drop to top of page" title="Drop to top of page">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+</body>
+</html>

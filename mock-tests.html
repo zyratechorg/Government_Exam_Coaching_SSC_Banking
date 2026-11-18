@@ -1,0 +1,629 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online CBT Mock Tests – Test Your Preparation &amp; Measure Progress | GovExam Academy</title>
+  <meta name="description" content="Attempt interactive SSC and Banking CBT mock tests with live countdown timers, question palettes, mark-for-review controls, and instant performance analytics." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+
+  <!-- Top Academic Utility Bar -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div>
+        <strong>Interactive CBT Testing Engine:</strong> Live Timer &bull; Question Palette &bull; Instant Score &amp; Accuracy Analytics
+      </div>
+      <div class="top-utility-links">
+        <a href="faculty.html">Expert Faculty</a>
+        <a href="study-materials.html">Study Materials &amp; PDFs</a>
+        <a href="mock-tests.html" class="active">CBT Mock Test Portal</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Sticky Navbar -->
+  <header class="site-header">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/logo.png" alt="GovExam Academy Logo" class="brand-logo-icon" width="52" height="40" />
+        <div class="brand-text">
+          <span class="brand-name">GovExam Academy</span>
+          <span class="brand-descriptor">SSC &amp; BANKING ACADEMY</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="home-2.html" class="nav-link">Home 2</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="products.html" class="nav-link">Study Kits</a>
+        <a href="results.html" class="nav-link">Results</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-primary btn-sm hide-tablet">Login</a>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Theme" title="Toggle Theme">
+          <span class="theme-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+          <span class="theme-label">Dark</span>
+        </button>
+        <button type="button" class="icon-btn" data-rtl-toggle aria-label="Toggle RTL" title="Toggle Right-to-Left / Left-to-Right">
+          <span class="rtl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4m0 0l4-4M4 7l4 4"/><path d="M4 17h16m0 0l-4-4m4 4l-4 4"/></svg></span>
+          <span class="rtl-label">RTL</span>
+        </button>
+        <button type="button" class="mobile-toggle" data-mobile-open aria-label="Open Navigation Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer-backdrop"></div>
+  <aside class="mobile-drawer" aria-label="Mobile Menu">
+    <div class="mobile-drawer-header">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/logo.png" alt="GovExam Academy Logo" class="brand-logo-icon" width="52" height="40" />
+        <div class="brand-text">
+          <span class="brand-name">GovExam Academy</span>
+          <span class="brand-descriptor">SSC &amp; BANKING ACADEMY</span>
+        </div>
+      </a>
+      <button type="button" class="modal-close" data-mobile-close aria-label="Close Menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-list">
+      <a href="index.html"><span>Home</span> <span class="nav-arrow">&rarr;</span></a>
+      <a href="home-2.html"><span>Home 2</span> <span class="nav-arrow">&rarr;</span></a>
+      <a href="about.html"><span>About</span> <span class="nav-arrow">&rarr;</span></a>
+      <a href="services.html"><span>Services</span> <span class="nav-arrow">&rarr;</span></a>
+      <a href="courses.html"><span>Courses</span> <span class="nav-arrow">&rarr;</span></a>
+      <a href="products.html"><span>Study Kits</span> <span class="nav-arrow">&rarr;</span></a>
+      <a href="results.html"><span>Results</span> <span class="nav-arrow">&rarr;</span></a>
+      <a href="contact.html"><span>Contact</span> <span class="nav-arrow">&rarr;</span></a>
+      <a href="dashboard.html"><span>Dashboard</span> <span class="nav-arrow">&rarr;</span></a>
+    </nav>
+    <div class="mobile-drawer-controls">
+      <a href="login.html" class="btn btn-primary btn-block" style="margin-bottom:0.75rem;">Login</a>
+      <div class="mobile-toggles-row">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Theme" title="Toggle Theme"><span class="theme-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="theme-label">Dark</span></button>
+        <button type="button" class="icon-btn" data-rtl-toggle aria-label="Toggle RTL" title="Toggle Right-to-Left / Left-to-Right"><span class="rtl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4m0 0l4-4M4 7l4 4"/><path d="M4 17h16m0 0l-4-4m4 4l-4 4"/></svg></span><span class="rtl-label">RTL</span></button>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ====================================================================
+         SECTION 01 – HERO
+         Image Used: Photo #66 (Indian female students seated in numbered cubicles 3, 4, 5 practicing online tests on laptops)
+         ==================================================================== -->
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div class="reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>ONLINE ASSESSMENT &amp; CBT ENGINE</div>
+          <h1>Test Your Preparation. Measure Your Progress.</h1>
+          <p>
+            Practice full-length and sectional mock tests in a realistic computer-based testing environment. Try our live interactive 5-question CBT simulator right on this page.
+          </p>
+          <div class="hero-cta-group" style="margin-bottom:0;">
+            <a href="#cbtExamEngine" class="btn btn-gold">Attempt Live Demo Test Now</a>
+            <a href="#performance-analytics" class="btn btn-outline-light">View Sample Analytics</a>
+          </div>
+        </div>
+        <div class="page-hero-media reveal">
+          <img src="images/image-66.png" alt="Indian female aspirants seated in numbered study cubicles practicing online CBT mock tests on laptops" width="608" height="360" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 02 – TEST CATEGORIES (6 INTERACTIVE CARDS)
+         ==================================================================== -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>EXAM-WISE ASSESSMENT STREAMS</div>
+          <h2 class="section-title">Explore 6 Dedicated Mock Test Categories</h2>
+          <p class="section-desc">
+            Every test category is configured with the exact marking scheme, negative deduction rule, and sectional timer of the official recruiting body.
+          </p>
+        </div>
+
+        <div class="grid-6">
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>100 Qs / 60 Mins (Tier-I)</span></div>
+              <h3 class="acad-card-title">SSC CGL Test Series</h3>
+              <p class="acad-card-desc">Tier-I speed tests (+2 / -0.50) and Tier-II Paper-I session-locked simulations (+3 / -1) with Computer proficiency module.</p>
+              <div class="acad-card-footer">
+                <span class="card-tag">50 Full Mocks</span>
+                <a href="#cbtExamEngine" class="btn btn-primary btn-sm">Try Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>10+2 &amp; Matric Level</span></div>
+              <h3 class="acad-card-title">SSC CHSL &amp; MTS Series</h3>
+              <p class="acad-card-desc">Includes CHSL Tier-I/II tests and MTS Session-I (no negative marking) + Session-II (merit-deciding GA &amp; English) mocks.</p>
+              <div class="acad-card-footer">
+                <span class="card-tag">45 Full Mocks</span>
+                <a href="#cbtExamEngine" class="btn btn-primary btn-sm">Try Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>Forces &amp; Police CBT</span></div>
+              <h3 class="acad-card-title">SSC GD &amp; CPO Series</h3>
+              <p class="acad-card-desc">80-question 60-minute SSC GD tests and 200-question SSC CPO Paper-I &amp; Paper-II English comprehension marathons.</p>
+              <div class="acad-card-footer">
+                <span class="card-tag">40 Full Mocks</span>
+                <a href="#cbtExamEngine" class="btn btn-primary btn-sm">Try Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>20-Min Sectional Locks</span></div>
+              <h3 class="acad-card-title">SBI PO Mock Series</h3>
+              <p class="acad-card-desc">Prelims speed tests and Mains Data Analysis, High-Level Reasoning, Financial Awareness, and Descriptive typing interface.</p>
+              <div class="acad-card-footer">
+                <span class="card-tag">50 Officer Tests</span>
+                <a href="#cbtExamEngine" class="btn btn-primary btn-sm">Try Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>PO &amp; Clerical Cadre</span></div>
+              <h3 class="acad-card-title">IBPS PO &amp; Clerk Series</h3>
+              <p class="acad-card-desc">State-wise clerical cut-off trackers and officer-level Prelims/Mains full mocks with instant percentile comparisons.</p>
+              <div class="acad-card-footer">
+                <span class="card-tag">65 Combined Tests</span>
+                <a href="#cbtExamEngine" class="btn btn-primary btn-sm">Try Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>Phase-I &amp; Phase-II</span></div>
+              <h3 class="acad-card-title">RBI Grade B &amp; Regulatory</h3>
+              <p class="acad-card-desc">200-mark Phase-I QRE + GA mocks and Phase-II Economic &amp; Social Issues (ESI) and Finance &amp; Management (FM) tests.</p>
+              <div class="acad-card-footer">
+                <span class="card-tag">35 Officer Tests</span>
+                <a href="#cbtExamEngine" class="btn btn-primary btn-sm">Try Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 03 – FULL-LENGTH MOCK TESTS (4 FEATURED SERIES)
+         ==================================================================== -->
+    <section class="section section-offwhite">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>ALL-INDIA BENCHMARK SERIES</div>
+          <h2 class="section-title">Full-Length SSC &amp; Banking Test Series</h2>
+          <p class="section-desc">
+            Scheduled weekend live mocks and on-demand full-length papers with video solutions.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>SSC Tier-I Flagship</span></div>
+              <h3 class="acad-card-title">SSC CGL 60-Min Speed Mock Pack</h3>
+              <p class="acad-card-desc">100 Questions | 200 Marks | 60 Minutes. Trains rapid switching from Reasoning &amp; GK to Quant &amp; English.</p>
+              <div class="acad-card-footer">
+                <a href="#cbtExamEngine" class="btn btn-secondary btn-sm btn-block">Start Sample Test</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>SSC Tier-II Flagship</span></div>
+              <h3 class="acad-card-title">SSC CGL Tier-II Session Simulator</h3>
+              <p class="acad-card-desc">150 Minutes full simulation covering Section-I (Maths + Reasoning), Section-II (English + GA) &amp; Section-III Computer.</p>
+              <div class="acad-card-footer">
+                <a href="#cbtExamEngine" class="btn btn-secondary btn-sm btn-block">Start Sample Test</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>Banking Prelims Flagship</span></div>
+              <h3 class="acad-card-title">SBI &amp; IBPS Prelims 20-20-20 Pack</h3>
+              <p class="acad-card-desc">100 Questions | 60 Minutes with strict 20-minute non-skippable locks for English, Quant, and Reasoning.</p>
+              <div class="acad-card-footer">
+                <a href="#cbtExamEngine" class="btn btn-secondary btn-sm btn-block">Start Sample Test</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="acad-card reveal">
+            <div class="acad-card-body">
+              <div class="card-meta-row"><span>Banking Mains Flagship</span></div>
+              <h3 class="acad-card-title">SBI &amp; IBPS Mains Endurance Series</h3>
+              <p class="acad-card-desc">3-Hour full Mains simulation with Caselet DI, Multi-Variable Puzzles, Banking Awareness, and Descriptive Writing.</p>
+              <div class="acad-card-footer">
+                <a href="#cbtExamEngine" class="btn btn-secondary btn-sm btn-block">Start Sample Test</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 04 – SUBJECT-WISE PRACTICE (6 CARDS + COLLABORATIVE REVIEW IMAGE)
+         Image Used: Photo #7 (Four young Indian students huddled together analyzing open notebooks and test documents)
+         ==================================================================== -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>TARGETED SECTIONAL DRILLS</div>
+          <h2 class="section-title">Subject-Wise Practice &amp; Post-Test Review</h2>
+          <p class="section-desc">
+            Strengthen individual subjects with 15-minute topic drills before attempting full-length marathons.
+          </p>
+        </div>
+
+        <div class="grid-6" style="margin-bottom:2.5rem;">
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <h3 class="acad-card-title" style="font-size:1.1rem;">Quantitative Aptitude Drills</h3>
+            <p class="acad-card-desc" style="margin-bottom:1rem;">Simplification, Number Series, Quadratic, Arithmetic &amp; Advance Maths sets.</p>
+            <a href="#cbtExamEngine" class="btn btn-secondary btn-sm" style="margin-top:auto;">Practice Quant</a>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <h3 class="acad-card-title" style="font-size:1.1rem;">Reasoning Ability Drills</h3>
+            <p class="acad-card-desc" style="margin-bottom:1rem;">Seating Arrangements, Floor/Box Puzzles, Syllogism, Coding &amp; Non-Verbal sets.</p>
+            <a href="#cbtExamEngine" class="btn btn-secondary btn-sm" style="margin-top:auto;">Practice Reasoning</a>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <h3 class="acad-card-title" style="font-size:1.1rem;">English Language Drills</h3>
+            <p class="acad-card-desc" style="margin-bottom:1rem;">Editorial Reading Comprehension, Cloze Test, Para-Jumbles &amp; Error Spotting.</p>
+            <a href="#cbtExamEngine" class="btn btn-secondary btn-sm" style="margin-top:auto;">Practice English</a>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <h3 class="acad-card-title" style="font-size:1.1rem;">General Awareness &amp; Science</h3>
+            <p class="acad-card-desc" style="margin-bottom:1rem;">Indian Polity, Modern History, Geography, Physics, Chemistry &amp; Biology MCQs.</p>
+            <a href="#cbtExamEngine" class="btn btn-secondary btn-sm" style="margin-top:auto;">Practice GS/GK</a>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <h3 class="acad-card-title" style="font-size:1.1rem;">Banking Awareness Drills</h3>
+            <p class="acad-card-desc" style="margin-bottom:1rem;">RBI Monetary Policy, Basel Norms, Financial Markets &amp; Union Budget quizzes.</p>
+            <a href="#cbtExamEngine" class="btn btn-secondary btn-sm" style="margin-top:auto;">Practice Banking</a>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <h3 class="acad-card-title" style="font-size:1.1rem;">Computer Knowledge Drills</h3>
+            <p class="acad-card-desc" style="margin-bottom:1rem;">Hardware, OS, MS Office 365 Shortcuts, Networking &amp; Cyber Security quizzes.</p>
+            <a href="#cbtExamEngine" class="btn btn-secondary btn-sm" style="margin-top:auto;">Practice Computer</a>
+          </div>
+        </div>
+
+        <div class="service-split-row reveal" style="padding:1.5rem;border-radius:var(--radius-lg);background:var(--bg-alt);border:1px solid var(--border-subtle);">
+          <div class="service-split-media" style="aspect-ratio:16/9.5;">
+            <img src="images/image-7.png" alt="Four young Indian students huddled together analyzing open notebooks and science/general awareness test papers" loading="lazy" width="740" height="493" />
+          </div>
+          <div>
+            <span class="card-tag" style="background:var(--bg-mint);color:var(--primary-green);margin-bottom:0.75rem;display:inline-block;">Post-Mock Peer &amp; Mentor Analysis</span>
+            <h3 style="font-size:1.45rem;margin-bottom:0.75rem;">Spending 2 Hours Analyzing a 1-Hour Mock Test</h3>
+            <p style="color:var(--text-muted);margin-bottom:1rem;">
+              Taking a mock test is only half the work. Our post-test review groups and solution sheets help you categorize every mistake into Conceptual Gaps, Calculation Slips, or Misread Statements—including General Science and Technical GK questions.
+            </p>
+            <a href="#cbtExamEngine" class="btn btn-primary btn-sm">Jump to Interactive CBT Simulator &darr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 05 – TEST INTERFACE PREVIEW (FULLY INTERACTIVE CBT ENGINE)
+         ==================================================================== -->
+    <section class="section section-mint" id="cbt-simulator-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>LIVE FRONTEND CBT SIMULATOR</div>
+          <h2 class="section-title">Interactive Online Examination Interface</h2>
+          <p class="section-desc">
+            Select options, mark questions for review, switch questions using the numbered palette, and click "Submit Test" to dynamically compute your score and accuracy below!
+          </p>
+        </div>
+
+        <div id="cbtResultFeedback" style="display:none;padding:1.15rem 1.5rem;border-radius:var(--radius-md);background:var(--deep-forest);color:#FFFFFF;margin-bottom:1.5rem;box-shadow:var(--shadow-md);"></div>
+
+        <div class="exam-engine-box reveal" id="cbtExamEngine">
+          <div class="exam-engine-topbar">
+            <div>
+              <div style="font-size:0.75rem;color:#93C5FD;font-weight:700;letter-spacing:0.06em;">COMBINED SSC &amp; BANKING DEMO MOCK — SET A</div>
+              <div style="font-size:1.1rem;font-weight:700;">Scheme: +2.0 Correct | -0.50 Incorrect</div>
+            </div>
+            <div class="exam-timer-pill">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span>Time Left:</span>
+              <span data-cbt-timer>00:15:00</span>
+            </div>
+          </div>
+
+          <div class="exam-engine-body">
+            <!-- Left Question Pane -->
+            <div class="exam-question-pane">
+              <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;padding-bottom:1rem;border-bottom:1px solid var(--border-subtle);">
+                <strong data-cbt-qnum style="font-size:1.05rem;color:var(--text-heading);">Question 1 of 5</strong>
+                <span class="card-tag" data-cbt-subj style="background:var(--bg-mint);color:var(--primary-green);">Quantitative Aptitude</span>
+              </div>
+
+              <p data-cbt-qtext style="font-size:1.05rem;font-weight:600;margin-top:1.25rem;line-height:1.65;">
+                Loading question...
+              </p>
+
+              <div class="exam-options-list" data-cbt-options>
+                <!-- Populated dynamically by interactions.js -->
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;padding-top:1rem;border-top:1px solid var(--border-subtle);">
+                <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
+                  <button type="button" class="btn btn-secondary btn-sm" data-cbt-review>Mark for Review</button>
+                  <button type="button" class="btn btn-secondary btn-sm" data-cbt-clear>Clear Response</button>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
+                  <button type="button" class="btn btn-secondary btn-sm" data-cbt-prev>&larr; Previous</button>
+                  <button type="button" class="btn btn-primary btn-sm" data-cbt-next>Save &amp; Next &rarr;</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Palette Pane -->
+            <div class="exam-palette-pane">
+              <div>
+                <h3 style="font-size:1rem;margin-bottom:0.5rem;">Question Palette</h3>
+                <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:0.75rem;">Click any question number to jump directly:</p>
+
+                <div class="palette-grid">
+                  <button type="button" class="palette-num-btn current" data-cbt-palette="0">1</button>
+                  <button type="button" class="palette-num-btn" data-cbt-palette="1">2</button>
+                  <button type="button" class="palette-num-btn" data-cbt-palette="2">3</button>
+                  <button type="button" class="palette-num-btn" data-cbt-palette="3">4</button>
+                  <button type="button" class="palette-num-btn" data-cbt-palette="4">5</button>
+                </div>
+
+                <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.78rem;color:var(--text-muted);margin-top:1.25rem;">
+                  <div style="display:flex;align-items:center;gap:0.5rem;">
+                    <span style="width:14px;height:14px;border-radius:4px;background:var(--emerald-green);display:inline-block;"></span>
+                    <span>Answered</span>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem;">
+                    <span style="width:14px;height:14px;border-radius:4px;background:var(--gold-accent);display:inline-block;"></span>
+                    <span>Marked for Review</span>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem;">
+                    <span style="width:14px;height:14px;border-radius:4px;border:2px solid var(--deep-forest);display:inline-block;"></span>
+                    <span>Current Question</span>
+                  </div>
+                </div>
+              </div>
+
+              <div style="margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--border-subtle);">
+                <button type="button" class="btn btn-primary btn-block" data-cbt-submit>Submit Test &amp; View Score</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 06 – PERFORMANCE ANALYSIS (DYNAMICALLY UPDATED BY CBT SUBMIT)
+         ==================================================================== -->
+    <section class="section section-white" id="performance-analytics">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>DIAGNOSTIC SCORECARD</div>
+          <h2 class="section-title">Post-Test Performance Analysis</h2>
+          <p class="section-desc">
+            Submit the interactive test above to update these metrics in real time, or inspect our standard 6-metric diagnostic breakdown below.
+          </p>
+        </div>
+
+        <div class="grid-6" style="margin-bottom:2.5rem;">
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);">NET SCORE</div>
+            <div data-perf-score style="font-size:1.75rem;font-weight:800;color:var(--primary-green);margin-block:0.35rem;">8.0 / 10.0</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);">Normalized Percentile: 94.2%</div>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);">ACCURACY RATE</div>
+            <div data-perf-accuracy style="font-size:1.75rem;font-weight:800;color:var(--primary-green);margin-block:0.35rem;">88%</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);">Target Benchmark: &ge;85%</div>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);">CORRECT ANSWERS</div>
+            <div data-perf-correct style="font-size:1.75rem;font-weight:800;color:var(--emerald-green);margin-block:0.35rem;">4 Correct</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);">+2.0 Marks per question</div>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);">INCORRECT ANSWERS</div>
+            <div data-perf-incorrect style="font-size:1.75rem;font-weight:800;color:#D97706;margin-block:0.35rem;">0 Incorrect</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);">-0.50 Negative Deduction</div>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);">TIME TAKEN</div>
+            <div style="font-size:1.75rem;font-weight:800;color:var(--text-heading);margin-block:0.35rem;">03m 42s</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);">Avg 44s per question</div>
+          </div>
+          <div class="acad-card reveal" style="padding:1.35rem;">
+            <div style="font-size:0.78rem;font-weight:700;color:var(--text-muted);">SUBJECT-WISE RANK</div>
+            <div style="font-size:1.75rem;font-weight:800;color:var(--primary-green);margin-block:0.35rem;">Top 6%</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);">Strongest: Reasoning &amp; Banking</div>
+          </div>
+        </div>
+
+        <!-- Subject-Wise Performance Bars -->
+        <div class="acad-card reveal" style="padding:1.75rem;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;">
+            <h3 style="font-size:1.25rem;">Subject-Wise Accuracy &amp; Speed Breakdown (Demo Report)</h3>
+            <a href="dashboard.html" class="btn btn-primary btn-sm">View Full Analytics in Dashboard &rarr;</a>
+          </div>
+          <div class="grid-2" style="gap:1.25rem;">
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:0.88rem;font-weight:700;margin-bottom:0.35rem;">
+                <span>Quantitative Aptitude (Compound Interest &amp; DI)</span>
+                <span style="color:var(--primary-green);">86% Accuracy</span>
+              </div>
+              <div style="height:10px;border-radius:99px;background:var(--bg-mint);overflow:hidden;margin-bottom:1rem;">
+                <div style="width:86%;height:100%;background:var(--primary-green);"></div>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;font-size:0.88rem;font-weight:700;margin-bottom:0.35rem;">
+                <span>Reasoning Ability (Coding &amp; Seating Puzzles)</span>
+                <span style="color:var(--primary-green);">92% Accuracy</span>
+              </div>
+              <div style="height:10px;border-radius:99px;background:var(--bg-mint);overflow:hidden;">
+                <div style="width:92%;height:100%;background:var(--emerald-green);"></div>
+              </div>
+            </div>
+
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:0.88rem;font-weight:700;margin-bottom:0.35rem;">
+                <span>English Language (Subject-Verb &amp; Editorial RC)</span>
+                <span style="color:var(--primary-green);">84% Accuracy</span>
+              </div>
+              <div style="height:10px;border-radius:99px;background:var(--bg-mint);overflow:hidden;margin-bottom:1rem;">
+                <div style="width:84%;height:100%;background:var(--primary-green);"></div>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;font-size:0.88rem;font-weight:700;margin-bottom:0.35rem;">
+                <span>General &amp; Banking Awareness (Polity &amp; Repo Rate)</span>
+                <span style="color:var(--primary-green);">89% Accuracy</span>
+              </div>
+              <div style="height:10px;border-radius:99px;background:var(--bg-mint);overflow:hidden;">
+                <div style="width:89%;height:100%;background:var(--emerald-green);"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:1rem;">
+            <img src="assets/images/logo.png" alt="GovExam Academy Logo" class="brand-logo-icon" width="52" height="40" />
+            <div class="brand-text">
+              <span class="brand-name" style="color:#FFFFFF;">GovExam Academy</span>
+              <span class="brand-descriptor" style="color:#93C5FD;">SSC &amp; BANKING ACADEMY</span>
+            </div>
+          </a>
+          <p style="color:#CBD5E1;font-size:0.9rem;margin-bottom:1.25rem;">
+            Dedicated competitive examination coaching institute for SSC CGL, CHSL, MTS, GD, SBI PO/Clerk, IBPS PO/Clerk, and RBI Grade B aspirants.
+          </p>
+          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-bottom:1.25rem;">
+            <span class="card-tag" style="background:rgba(255,255,255,0.08);color:#F1F5F9;border-color:rgba(255,255,255,0.18);">Classroom &amp; Live Online</span>
+            <span class="card-tag" style="background:rgba(255,255,255,0.08);color:#F1F5F9;border-color:rgba(255,255,255,0.18);">CBT Test Lab</span>
+          </div>
+          <div class="footer-social-wrap">
+            <span class="footer-social-label">Follow Us:</span>
+            <div class="footer-social-links">
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn social-yt" aria-label="YouTube Channel" title="Watch Free Lectures on YouTube">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn social-fb" aria-label="Facebook Page" title="Follow Us on Facebook">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn social-ig" aria-label="Instagram Profile" title="Follow Us on Instagram">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn social-wa" aria-label="WhatsApp Helpline" title="Chat on WhatsApp">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Academy Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Page 1</a></li>
+            <li><a href="home-2.html">Home Page 2 (Learning Hub)</a></li>
+            <li><a href="about.html">About Our Academy</a></li>
+            <li><a href="services.html">Coaching Services</a></li>
+            <li><a href="faculty.html">Faculty &amp; Mentors</a></li>
+            <li><a href="results.html">Results &amp; Achievements</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Exam Courses</h4>
+          <ul class="footer-links">
+            <li><a href="courses.html#ssc-courses">SSC CGL Complete Batch</a></li>
+            <li><a href="courses.html#ssc-courses">SSC CHSL (10+2) Target</a></li>
+            <li><a href="courses.html#ssc-courses">SSC MTS &amp; GD Constable</a></li>
+            <li><a href="courses.html#banking-courses">SBI PO Prelims + Mains</a></li>
+            <li><a href="courses.html#banking-courses">IBPS PO &amp; Clerk Batch</a></li>
+            <li><a href="courses.html#banking-courses">RBI Grade B Foundation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Student Resources</h4>
+          <ul class="footer-links">
+            <li><a href="products.html">Study Material Kits</a></li>
+            <li><a href="study-materials.html">PDF Notes &amp; PYQ Papers</a></li>
+            <li><a href="mock-tests.html">Online CBT Mock Tests</a></li>
+            <li><a href="dashboard.html">Student Dashboard</a></li>
+            <li><a href="login.html">Student Portal Login</a></li>
+            <li><a href="register.html">New Student Registration</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Academic Counselling</h4>
+          <p style="color:#CBD5E1;font-size:0.88rem;margin-bottom:1rem;">
+            Need guidance choosing between SSC and Banking preparation tracks?
+          </p>
+          <a href="contact.html" class="btn btn-gold btn-sm btn-block" style="margin-bottom:0.75rem;">Book Free Counselling</a>
+          <a href="courses.html" class="btn btn-outline-light btn-sm btn-block">Explore Courses</a>
+        </div>
+      </div>
+            <div class="footer-bottom">
+        <div>&copy; 2026 Government Exam Coaching – SSC &amp; Banking Academy. All rights reserved.</div>
+        <div>Demo figures and illustrative achiever profiles are displayed for academic platform demonstration.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/interactions.js"></script>
+  <!-- Fixed Floating Drop to Top Button -->
+  <button type="button" class="drop-to-top-btn" id="dropToTopBtn" data-back-to-top aria-label="Drop to top of page" title="Drop to top of page">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+</body>
+</html>

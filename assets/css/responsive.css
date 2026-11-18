@@ -1,0 +1,252 @@
+/* ==========================================================================
+   GOVERNMENT EXAM COACHING – SSC & BANKING
+   Strict Responsive Breakpoints & Tablet/Mobile Alignment (responsive.css)
+   Tested Widths: 320px, 360px, 375px, 390px, 414px, 430px, 768px, 820px,
+                  1024px, 1280px, 1366px, 1440px, 1600px, 1920px+
+   ========================================================================== */
+
+/* Large Desktops (1600px+) */
+@media (min-width: 1600px) {
+  :root {
+    --container-max: 1400px;
+  }
+}
+
+/* Compact Laptops (1025px - 1279px) */
+@media (max-width: 1279px) {
+  .nav-link {
+    padding: 0.45rem 0.55rem;
+    font-size: 0.82rem;
+  }
+  .brand-name {
+    font-size: 1rem;
+  }
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .footer-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .editorial-hub-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .editorial-center-visual {
+    grid-column: span 2;
+    max-height: 420px;
+    aspect-ratio: 16 / 9;
+    order: -1;
+  }
+}
+
+/* Tablet Landscape & 1024px Breakpoint (Strict Check) */
+@media (max-width: 1080px) {
+  .nav-menu {
+    display: none;
+  }
+  .nav-actions .hide-tablet {
+    display: none;
+  }
+  /* Remove Theme and RTL buttons from navbar in mobile & tablet views (<= 1080px, including 1024px and 768px) because they are already present in the side bar menu */
+  .site-header .nav-actions .icon-btn,
+  .nav-actions .icon-btn {
+    display: none !important;
+  }
+  .dash-topbar-end .icon-btn {
+    display: none !important;
+  }
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  /* 6-card grids become 2 columns x 3 rows on Tablet (768px / 820px / 1024px) */
+  .grid-6 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.35rem;
+  }
+
+  /* 4-card grids become 2 x 2 on Tablet */
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.35rem;
+  }
+
+  .roadmap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bento-grid-6 .bento-item,
+  .bento-grid-6 .bento-item.bento-wide {
+    grid-column: span 6;
+  }
+
+  .hero-home1-grid,
+  .page-hero-grid,
+  .service-split-row {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .service-split-row.reverse .service-split-media {
+    order: 1;
+  }
+  .service-split-row.reverse .service-split-content {
+    order: 2;
+  }
+
+  .hero-visual-stage {
+    max-width: 680px;
+    margin-inline: auto;
+    width: 100%;
+  }
+
+  .exam-engine-body {
+    grid-template-columns: 1fr;
+  }
+
+  .exam-question-pane {
+    border-inline-end: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+}
+
+/* Tablet Portrait (768px - 820px) */
+@media (max-width: 860px) {
+  :root {
+    --header-height: 74px;
+  }
+
+  .top-utility-bar {
+    display: none;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .floating-card-3d.pos-top-start {
+    inset-inline-start: 0.5rem;
+  }
+
+  .floating-card-3d.pos-bottom-end {
+    inset-inline-end: 0.5rem;
+  }
+}
+
+/* Mobile Devices (320px - 640px) */
+@media (max-width: 640px) {
+  :root {
+    --header-height: 68px;
+    --section-py: 3.25rem;
+  }
+
+  .grid-4,
+  .grid-6,
+  .roadmap-grid,
+  .editorial-hub-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .editorial-center-visual {
+    grid-column: span 1;
+  }
+
+  .bento-grid-6 .bento-item,
+  .bento-grid-6 .bento-item.bento-wide {
+    grid-column: span 12;
+  }
+
+  .hero-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .floating-card-3d {
+    position: static;
+    margin-top: 0.75rem;
+    width: 100%;
+  }
+
+  .hero-visual-stage {
+    padding: 0;
+  }
+
+  .hero-ring-1,
+  .hero-ring-2 {
+    display: none;
+  }
+
+  .filter-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input-wrap {
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .acad-card-footer.stack-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .auth-top-controls {
+    top: 0.75rem;
+    inset-inline-end: 0.75rem;
+  }
+
+  .auth-card {
+    padding: 1.4rem;
+  }
+}
+
+/* Extra Small Mobile (320px - 360px) */
+@media (max-width: 374px) {
+  .brand-name {
+    font-size: 0.92rem;
+  }
+  .brand-descriptor {
+    font-size: 0.6rem;
+  }
+  .brand-logo-icon {
+    width: 44px; height: 34px; object-fit: contain;
+  }
+  .nav-actions .icon-btn span {
+    display: none;
+  }
+  .hero-title {
+    font-size: 1.85rem;
+  }
+  .section-title {
+    font-size: 1.55rem;
+  }
+}

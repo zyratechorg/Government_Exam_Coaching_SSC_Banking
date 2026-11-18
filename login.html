@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Login – Government Exam Coaching – SSC &amp; Banking</title>
+  <meta name="description" content="Sign in to your personalized SSC and Banking Student Dashboard to access live classes, study materials, and CBT mock tests." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body class="auth-standalone-body">
+
+  <!-- Top Right Theme & RTL Controls -->
+  <div class="auth-top-controls" aria-label="Appearance and Direction Controls">
+    <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Theme" title="Toggle Theme">
+      <span class="theme-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+      <span class="theme-label">Dark</span>
+    </button>
+    <button type="button" class="icon-btn" data-rtl-toggle aria-label="Toggle RTL" title="Toggle Right-to-Left / Left-to-Right">
+      <span class="rtl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4m0 0l4-4M4 7l4 4"/><path d="M4 17h16m0 0l-4-4m4 4l-4 4"/></svg></span>
+      <span class="rtl-label">RTL</span>
+    </button>
+  </div>
+
+  <!-- Centered Professional Login Card -->
+  <main class="auth-card" aria-labelledby="loginHeading">
+    <div class="auth-brand-header">
+      <a href="index.html" class="brand-logo" aria-label="Return to Home">
+        <img src="assets/images/logo.png" alt="GovExam Academy Logo" class="brand-logo-icon" width="52" height="40" />
+        <div class="brand-text" style="text-align:start;">
+          <span class="brand-name">GovExam Academy</span>
+          <span class="brand-descriptor">SSC &amp; BANKING ACADEMY</span>
+        </div>
+      </a>
+      <h1 id="loginHeading" style="font-size:1.65rem;margin-bottom:0.35rem;">Welcome Back, Aspirant</h1>
+      <p style="font-size:0.92rem;color:var(--text-muted);">
+        Sign in to access your enrolled batches, CBT mock tests, and performance analytics.
+      </p>
+    </div>
+
+    <form id="loginForm" novalidate>
+      <div class="form-group">
+        <label class="form-label" for="loginEmail">Email Address</label>
+        <input type="email" id="loginEmail" name="email" class="form-control" placeholder="student@govexamacademy.in" required />
+        <span class="form-error">Please enter a valid registered email address.</span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="loginPassword">Password</label>
+        <div class="password-field-wrap">
+          <input type="password" id="loginPassword" name="password" class="form-control" placeholder="Enter your password (min. 6 characters)" required />
+          <button type="button" class="password-toggle-btn" data-toggle-password="loginPassword" aria-label="Toggle password visibility" title="Show or hide password">
+            <svg class="eye-show" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <svg class="eye-hide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" style="display:none;" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+          </button>
+        </div>
+        <span class="form-error">Password must be at least 6 characters.</span>
+      </div>
+
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;flex-wrap:wrap;margin-bottom:1.35rem;font-size:0.875rem;">
+        <label style="display:inline-flex;align-items:center;gap:0.45rem;cursor:pointer;">
+          <input type="checkbox" name="rememberMe" style="width:16px;height:16px;accent-color:var(--primary-green);" />
+          <span>Remember me</span>
+        </label>
+        <a href="#forgot" id="forgotPasswordTrigger" style="color:var(--emerald-green);font-weight:700;">Forgot password?</a>
+      </div>
+
+      <div id="forgotPasswordNotice" style="display:none;padding:0.8rem 0.95rem;border-radius:10px;background:var(--bg-mint);color:var(--text-heading);font-size:0.84rem;margin-bottom:1.15rem;border:1px solid var(--border-strong);"></div>
+
+      <div id="loginSuccessBox" style="display:none;padding:0.85rem 1rem;border-radius:10px;background:var(--bg-mint);color:var(--primary-green);font-weight:700;font-size:0.9rem;margin-bottom:1.15rem;text-align:center;">
+        Authentication verified (Demo). Redirecting to your Student Dashboard...
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-lg btn-block" style="margin-bottom:1.25rem;">
+        Login to Student Portal
+      </button>
+
+      <div style="text-align:center;font-size:0.9rem;color:var(--text-muted);padding-top:1rem;border-top:1px solid var(--border-subtle);">
+        New to GovExam Academy?
+        <a href="register.html" style="color:var(--emerald-green);font-weight:700;margin-inline-start:0.25rem;">Create Student Account</a>
+      </div>
+    </form>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <!-- Fixed Floating Drop to Top Button -->
+  <button type="button" class="drop-to-top-btn" id="dropToTopBtn" data-back-to-top aria-label="Drop to top of page" title="Drop to top of page">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+</body>
+</html>

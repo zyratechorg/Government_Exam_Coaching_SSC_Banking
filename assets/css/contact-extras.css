@@ -1,0 +1,367 @@
+/* ==========================================================================
+   CONTACT PAGE EXTRAS – Info Bar, Map, FAQ Accordion
+   ========================================================================== */
+
+/* ------------------------------------------------------------------
+   Contact Info Bar (4-column, bright green accent)
+   ------------------------------------------------------------------ */
+.contact-info-bar {
+  background: linear-gradient(135deg, #0D47A1 0%, #1E40AF 50%, #0A2540 100%);
+  padding: 2.5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-info-bar::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 80% 50%, rgba(255,255,255,0.06) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  padding: 1.75rem 1.25rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-info-item:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.cib-icon-box {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1.5px solid rgba(255, 255, 255, 0.32);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #FFFFFF;
+  margin-inline: auto;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.cib-icon-box svg {
+  width: 24px;
+  height: 24px;
+}
+
+.cib-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.cib-label {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #93C5FD;
+  text-align: center;
+  margin-bottom: 0.15rem;
+}
+
+.cib-value {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  line-height: 1.45;
+  text-decoration: none;
+  text-align: center;
+  transition: color 0.2s;
+  display: block;
+}
+
+a.cib-value:hover {
+  color: #93C5FD;
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .contact-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .contact-info-item {
+    padding: 1.35rem 1rem;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Contact Map Section (bright, vivid green)
+   ------------------------------------------------------------------ */
+.contact-map-section {
+  padding: 4rem 0;
+  background: linear-gradient(180deg, #EFF6FF 0%, #DBEAFE 100%);
+}
+
+[data-theme="dark"] .contact-map-section {
+  background: linear-gradient(180deg, #06121E 0%, #0A1B2E 100%);
+}
+
+.contact-map-wrapper {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(13, 71, 161, 0.25);
+  border: 3px solid #2563EB;
+  height: 420px;
+}
+
+[data-theme="dark"] .contact-map-wrapper {
+  border-color: #2563EB;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.contact-map-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: hue-rotate(5deg) saturate(1.1);
+}
+
+.contact-map-overlay {
+  position: absolute;
+  top: 1.5rem;
+  inset-inline-start: 1.5rem;
+  z-index: 10;
+}
+
+.map-info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  background: #FFFFFF;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+  border: 1.5px solid rgba(13, 71, 161, 0.2);
+  max-width: 280px;
+}
+
+[data-theme="dark"] .map-info-card {
+  background: #0A1B2E;
+  border-color: rgba(37, 99, 235, 0.3);
+}
+
+.map-info-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0D47A1, #2563EB);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.map-info-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.map-info-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text-heading);
+  margin-bottom: 0.25rem;
+}
+
+.map-info-addr {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .contact-map-wrapper {
+    height: 300px;
+    border-radius: 16px;
+  }
+  .contact-map-overlay {
+    top: 0.75rem;
+    inset-inline-start: 0.75rem;
+  }
+  .map-info-card {
+    max-width: 220px;
+    padding: 0.75rem 1rem;
+  }
+}
+
+/* ------------------------------------------------------------------
+   FAQ Accordion
+   ------------------------------------------------------------------ */
+.faq-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.faq-item {
+  border-radius: 16px;
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-subtle);
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.faq-item:hover {
+  box-shadow: 0 6px 20px rgba(13, 71, 161, 0.12);
+}
+
+.faq-item.is-open {
+  border-color: var(--primary-green);
+  box-shadow: 0 8px 24px rgba(13, 71, 161, 0.15);
+}
+
+[data-theme="dark"] .faq-item {
+  background: #0A1B2E;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .faq-item.is-open {
+  border-color: #2563EB;
+}
+
+.faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: start;
+  transition: background 0.2s ease;
+}
+
+.faq-trigger:hover {
+  background: rgba(13, 71, 161, 0.04);
+}
+
+[data-theme="dark"] .faq-trigger:hover {
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.faq-question {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  line-height: 1.4;
+  flex: 1;
+}
+
+.faq-item.is-open .faq-question {
+  color: var(--primary-green);
+}
+
+.faq-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--bg-mint, #EFF6FF);
+  border: 1.5px solid var(--border-subtle);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--primary-green);
+  transition: transform 0.3s ease, background 0.25s ease;
+}
+
+.faq-icon svg {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.3s ease;
+}
+
+.faq-item.is-open .faq-icon {
+  background: var(--primary-green);
+  color: #FFFFFF;
+  border-color: var(--primary-green);
+}
+
+.faq-item.is-open .faq-icon svg {
+  transform: rotate(180deg);
+}
+
+.faq-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-panel.is-open {
+  max-height: 600px;
+}
+
+.faq-panel-body {
+  padding: 0 1.5rem 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.faq-panel-body p,
+.faq-panel-body li {
+  font-size: 0.93rem;
+  color: var(--text-body);
+  line-height: 1.65;
+}
+
+.faq-panel-body ul,
+.faq-panel-body ol {
+  padding-left: 1.25rem;
+}
+
+.faq-panel-body li {
+  margin-bottom: 0.4rem;
+}
+
+@media (max-width: 600px) {
+  .faq-trigger {
+    padding: 1rem 1.15rem;
+  }
+  .faq-question {
+    font-size: 0.93rem;
+  }
+  .faq-panel-body {
+    padding: 0 1.15rem 1.15rem;
+  }
+}
